@@ -294,13 +294,6 @@ qaSQL <- etl_qa_run_pipeline(
 
     Visualizing data ... running etl_qa_export_results()
 
-    Warning: Removed 4 rows containing missing values or values outside the scale range
-    (`geom_line()`).
-    Removed 4 rows containing missing values or values outside the scale range
-    (`geom_line()`).
-    Removed 4 rows containing missing values or values outside the scale range
-    (`geom_line()`).
-
     Finished! Check your output_directory: C:\Users\DCOLOM~1.KC\AppData\Local\Temp\Rtmp27aLWN
 
 Since we set `check_chi = TRUE`, the function pulled in all available
@@ -321,15 +314,7 @@ list.files(tempdir())
 
      [1] "birth.final_analytic_qa_2024_09_30.xlsx"       
      [2] "birth.final_analytic_qa_missing_2024_09_30.pdf"
-     [3] "birth.final_analytic_qa_values_2024_09_30.pdf" 
-     [4] "file11781f1316f9"                              
-     [5] "file1178212542a6"                              
-     [6] "file11783c4a154"                               
-     [7] "file1178474c2d29"                              
-     [8] "file117847ad29ca"                              
-     [9] "file11784e5c2ed5"                              
-    [10] "file11785c6a719a"                              
-    [11] "file1178629866a4"                              
+     [3] "birth.final_analytic_qa_values_2024_09_30.pdf"                           
 
 - `birth.final_analytic_qa_missing_2024_09_30.pdf` contains graphs like
   the one showin in Figure 1.
